@@ -1,5 +1,4 @@
 package mipaquete;
-
 import java.util.Scanner;
 
 public class Practica0{
@@ -10,7 +9,7 @@ public class Practica0{
         String nombre;
         System.out.print("Proporciona tu nombre: ");
         nombre= input.nextLine();
-        System.out.printf("Bienvenido %s al curso")
+        System.out.printf("Bienvenido %s al curso de POO\n" ,nombre);
     }
 
     public static void main(String args[]){
